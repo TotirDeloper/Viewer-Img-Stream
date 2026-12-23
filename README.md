@@ -138,7 +138,7 @@ TIPOS_MIME = {
 
 **[📥 Descargar Visor de Imágenes para Windows (v1.0)](https://github.com/TotirDeloper/Viewer-Img-Stream/releases/tag/v1.1)**
 
-*   **Tamaño:** ~21 MB 
+*   **Tamaño:** ~33 MB 
 *   **No requiere instalación** (Portable)
 *   **Compatible con OBS Studio**
 
